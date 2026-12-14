@@ -11,7 +11,7 @@ Summary: Browser control harness for AI agents
 
 Development: https://github.com/browser-use/browser-harness
 
-Documentation: https://github.com/browser-use/browser-harness/blob/v0.1.13/README.md
+Documentation: https://github.com/browser-use/browser-harness/blob/v0.1.16/README.md
 
 Browser Harness lets Claude Code, Codex or Cursor use your real Chrome browser: open pages, click, type, read and download, logged in as you. 
 Paste one prompt into your coding agent to set it up. 
