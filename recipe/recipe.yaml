@@ -1,5 +1,5 @@
 context:
-  version: "0.1.13"
+  version: "0.1.16"
 
 package:
   name: browser-harness
@@ -10,7 +10,7 @@ source:
   # Match the Pillow 13 override used by Hermes; patch wheel metadata too.
   patches:
     - pillow13.patch
-  sha256: 284dc547a042c309feafd9a9f4a74b2a8651b7963ea3ac6cb2f2d64889f6a8f3
+  sha256: 37c5027f0ddec2f6c4be5accacf26e38d3d676be6b813dcaff7b2f39ca96802b
 
 build:
   number: 0
